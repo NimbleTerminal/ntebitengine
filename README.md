@@ -105,8 +105,8 @@ With [Task](https://taskfile.dev/) installed, `task serve-wasm-site` does both.
 `task check-site` checks the generated assets and WASM binaries. Generated
 runtime files and binaries are ignored by Git.
 
-Browser builds select the pinned Bubble Tea browser fork through `wasm.work`;
-native builds still use upstream Bubble Tea. The booba bridge is confined to the
+Browser and native builds use the same upstream Bubble Tea release.
+The booba bridge is confined to the
 example runner. The demos and `booba-assets` tool live in the separate
 `examples/go.mod`, which uses the local adapter through a relative replacement.
 Demo commands run from the repository root; `go -C examples` selects that module.

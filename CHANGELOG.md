@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-13
+
+### Changed
+
+- Use upstream Bubble Tea v2.3.0 for both browser and native demos with booba v0.14.0. Remove the browser-only Bubble Tea fork and `wasm.work`.
+- Update Ebitengine to v2.10.7, ntpicture and ntcanvas to v0.3.1, and refresh other Go dependencies.
+- Update the Hugo Book documentation theme to v0.16.0.
+
 ## [0.1.2] - 2026-11-05
 
 ### Changed
@@ -29,7 +37,8 @@
 - Guides for event-loop ownership, state snapshots, shutdown, and frame-cost measurement.
 - CI for vet, race detection, graphics integration tests, and GitHub Pages deployment.
 
-[Unreleased]: https://github.com/NimbleTerminal/ntebitengine/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/NimbleTerminal/ntebitengine/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/NimbleTerminal/ntebitengine/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/NimbleTerminal/ntebitengine/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/NimbleTerminal/ntebitengine/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/NimbleTerminal/ntebitengine/releases/tag/v0.1.0

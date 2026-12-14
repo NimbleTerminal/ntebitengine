@@ -41,7 +41,6 @@ go -C examples vet ./...
 sh scripts/build-site.sh
 ```
 
-The browser build uses the checked-in `wasm.work` for the Bubble Tea browser fork.
 The equivalent task commands are `task run-ntui` and `task build-wasm-site`.
 
 Bundled Go Mono fonts use the [Go font license](../../web/licenses/go-fonts.txt).
